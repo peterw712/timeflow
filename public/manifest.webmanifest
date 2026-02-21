@@ -1,0 +1,17 @@
+{
+  "name": "Timeflow",
+  "short_name": "Timeflow",
+  "description": "Track time spent on named activities",
+  "theme_color": "#111827",
+  "background_color": "#111827",
+  "display": "standalone",
+  "start_url": "/",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
